@@ -1,0 +1,31 @@
+file,invoice_no,vehicle,invoice_date,expected_category,detail
+BF-3433.pdf,BF-3433,VNX-5121,2026-11-21,matched,
+BF-3702.pdf,BF-3702,TKR-3042,2026-10-14,matched,
+BF-3753.pdf,BF-3753,TKR-3041,2026-11-18,matched,
+BF-5552.pdf,BF-5552,VNX-5120,2026-09-18,matched,
+BF-6627.pdf,BF-6627,HLG-7788,2026-10-28,missing,No ledger entry
+BF-6825.pdf,BF-6825,VNX-5121,2026-09-04,matched,
+BF-7457.pdf,BF-7457,PQR-2209,2026-09-14,matched,
+BF-9493.pdf,BF-9493,TKR-3042,2026-10-17,matched,
+GF-4822.pdf,GF-4822,VNX-5120,2026-09-02,matched,
+GF-6640.pdf,GF-6640,HLG-7788,2026-10-28,matched,
+GF-6926.pdf,GF-6926,TKR-3041,2026-09-19,matched,
+GF-7233.pdf,GF-7233,PQR-2209,2026-09-30,amount_mismatch,Ledger is 150.00 lower than invoice
+GF-8005.pdf,GF-8005,PQR-2214,2026-10-11,matched,
+GF-8005_reissue.pdf,GF-8005,PQR-2214,2026-10-18,duplicate,Invoice number GF-8005 billed again
+GF-8301.pdf,GF-8301,HLG-7788,2026-10-07,suspected,Ledger date is +2 day(s) from invoice date
+RB-1763.pdf,RB-1763,PQR-2209,2026-11-11,matched,
+RB-1763_reissue.pdf,RB-1763,PQR-2209,2026-11-11,duplicate,Invoice number RB-1763 billed again
+RB-2674.pdf,RB-2674,HLG-7788,2026-10-14,matched,
+RB-2889.pdf,RB-2889,HLG-7790,2026-11-02,matched,
+RB-3478.pdf,RB-3478,TKR-3041,2026-11-08,matched,
+RB-3945.pdf,RB-3945,HLG-7790,2026-11-29,matched,
+RB-4197.pdf,RB-4197,HLG-7790,2026-10-01,amount_mismatch,Ledger is 75.00 higher than invoice
+RB-5056.pdf,RB-5056,VNX-5121,2026-10-21,missing,No ledger entry
+RB-5422.pdf,RB-5422,PQR-2214,2026-10-31,missing,Ledger row exists but is 5 days away (outside the window)
+RB-6054.pdf,RB-6054,VNX-5120,2026-11-11,matched,
+RB-6140.pdf,RB-6140,TKR-3041,2026-10-14,amount_mismatch,Ledger recorded the amount before tax
+RB-6533.pdf,RB-6533,VNX-5121,2026-09-27,matched,
+RB-7864.pdf,RB-7864,HLG-7788,2026-11-08,matched,
+RB-8219.pdf,RB-8219,VNX-5121,2026-09-21,suspected,Ledger date is -3 day(s) from invoice date
+RB-9974.pdf,RB-9974,VNX-5121,2026-09-09,suspected,Ledger date is -1 day(s) from invoice date

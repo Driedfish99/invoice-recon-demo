@@ -1,0 +1,6 @@
+reportlab>=4.0
+pdfplumber>=0.11
+openpyxl>=3.1
+pytest>=8.0
+# only needed to regenerate the README screenshots (scripts/make_screenshots.py)
+playwright>=1.45
